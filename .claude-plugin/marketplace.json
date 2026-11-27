@@ -1,0 +1,13 @@
+{
+  "name": "tokenpilot-panel",
+  "description": "A Claude Code side panel for TokenPilot AI spend",
+  "owner": {
+    "name": "balazsarva-dev"
+  },
+  "plugins": [
+    {
+      "name": "tokenpilot",
+      "source": "./"
+    }
+  ]
+}

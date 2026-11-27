@@ -1,0 +1,10 @@
+{
+  "name": "tokenpilot",
+  "version": "0.1.0",
+  "description": "Side panel with your TokenPilot AI spend: 30-day total, trend, top models and projects, savings",
+  "types": "./types/index.d.ts",
+  "author": {
+    "name": "balazsarva-dev"
+  },
+  "repository": "https://github.com/balazsarva-dev/tokenpilot-panel"
+}
