@@ -54,3 +54,6 @@ The API address, tenant, period and savings threshold are constants at the top o
 claude plugin validate .
 claude plugin test .
 ```
+
+## License
+MIT, see [`LICENSE`](LICENSE).

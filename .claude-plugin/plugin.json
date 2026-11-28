@@ -6,5 +6,6 @@
   "author": {
     "name": "balazsarva-dev"
   },
-  "repository": "https://github.com/balazsarva-dev/tokenpilot-panel"
+  "repository": "https://github.com/balazsarva-dev/tokenpilot-panel",
+  "license": "MIT"
 }
